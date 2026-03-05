@@ -16,6 +16,14 @@
 - **Zero Config**: Single binary, no background servers required.
 
 ## Installation
+
+**Via Crates.io (Recommended):**
+```bash
+cargo install netpulse-cli
+```
+*(The binary installed will simply be called `netpulse`)*.
+
+**Alternatively, via source:**
 ```bash
 git clone https://github.com/yourusername/netpulse
 cd netpulse
