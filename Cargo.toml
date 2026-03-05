@@ -1,6 +1,6 @@
 [package]
 name = "netpulse-cli"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "A zero-config, single-binary network quality monitor with percentile stats, jitter, and MTR-style traceroute"
 license = "MIT"
