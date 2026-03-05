@@ -25,7 +25,7 @@ cargo install netpulse-cli
 
 **Alternatively, via source:**
 ```bash
-git clone https://github.com/yourusername/netpulse
+git clone https://github.com/rafaelcapeloo/Netpulse
 cd netpulse
 cargo build --release
 ```

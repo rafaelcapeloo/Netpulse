@@ -6,7 +6,7 @@ description = "A zero-config, single-binary network quality monitor with percent
 license = "MIT"
 keywords = ["network", "monitoring", "icmp", "traceroute", "latency"]
 categories = ["command-line-utilities", "network-programming"]
-repository = "https://github.com/capelo/netpulse"
+repository = "https://github.com/rafaelcapeloo/Netpulse"
 readme = "README.md"
 
 [[bin]]
