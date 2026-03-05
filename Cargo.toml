@@ -1,0 +1,59 @@
+[package]
+name = "netpulse"
+version = "0.1.1"
+edition = "2021"
+description = "A zero-config, single-binary network quality monitor with percentile stats, jitter, and MTR-style traceroute"
+license = "MIT"
+keywords = ["network", "monitoring", "icmp", "traceroute", "latency"]
+categories = ["command-line-utilities", "network-programming"]
+repository = "https://github.com/capelo/netpulse"
+readme = "README.md"
+
+[[bin]]
+name = "netpulse"
+path = "src/main.rs"
+
+[lib]
+name = "netpulse"
+path = "src/lib.rs"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Raw socket access (for ICMP)
+socket2 = { version = "0.5", features = ["all"] }
+
+# CLI argument parsing
+clap = { version = "4", features = ["derive"] }
+
+# Serialization (JSON export + TOML config)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+# Lock-free data structures
+crossbeam = "0.8"
+
+# Error handling
+thiserror = "1"
+anyhow = "1"
+
+# Async trait support
+async-trait = "0.1"
+
+# TUI (for later)
+ratatui = "0.29"
+crossterm = "0.28"
+
+# Time utilities
+chrono = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full", "test-util"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+strip = true
